@@ -30,8 +30,6 @@ module.exports = class Binance {
   start(config, symbols) {
     this.symbols = symbols;
 
-    const { eventEmitter } = this;
-
     const opts = {};
 
     if (config.key && config.secret && config.key.length > 0 && config.secret.length > 0) {
@@ -83,9 +81,10 @@ module.exports = class Binance {
         60 * 60 * 15 * 1000
       );
     } else {
-      this.logger.info('Binace: Starting as anonymous; no trading possible');
+      this.logger.info('Binance: Starting as anonymous; no trading possible');
     }
 
+    const { eventEmitter } = this;
     symbols.forEach(symbol => {
       // live prices
       client.ws.ticker(symbol.symbol, ticker => {
@@ -156,11 +155,11 @@ module.exports = class Binance {
     } catch (e) {
       this.logger.error(`Binance: order create error: ${JSON.stringify(e.message, order, payload)}`);
 
-      if (e.message && e.message.toLowerCase().includes('insufficient balance')) {
-        return ExchangeOrder.createRejectedFromOrder(order, e.message);
+      if ((e.message && e.message.toLowerCase().includes('insufficient balance')) || (e.code && e.code === -2010)) {
+        return ExchangeOrder.createRejectedFromOrder(order, `${e.code} - ${e.message}`);
       }
 
-      return;
+      return undefined;
     }
 
     const exchangeOrder = Binance.createOrders(result)[0];
