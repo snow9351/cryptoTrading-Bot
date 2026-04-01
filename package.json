@@ -1,13 +1,13 @@
 {
-  "name": "crypto-trading-bot",
+  "name": "cryptoTrading-Bot",
   "version": "0.1.0",
   "author": "Daniel Espendiller",
-  "bugs": "https://github.com/Haehnchen/crypto-trading-bot/issues",
+  "bugs": "https://github.com/snow9351/cryptoTrading-Bot/issues",
   "contributors": [
     {
-      "email": "daniel@espendiller.net",
-      "name": "Daniel Espendiller",
-      "url": "http://espend.de/"
+      "email": "m.valladares.aidev@gmail.com",
+      "name": "Souta Hoshino",
+      "url": "https://soutaportolio.vercel.app/"
     }
   ],
   "bin": {
@@ -60,7 +60,7 @@
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Haehnchen/crypto-trading-bot.git"
+    "url": "https://github.com/snow9351/cryptoTrading-Bot.git"
   },
   "scripts": {
     "start": "npm run build:prod && node dist/index.js trade",

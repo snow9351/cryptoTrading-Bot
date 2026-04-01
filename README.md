@@ -1,6 +1,6 @@
 # Crypto Trading Bot
 
-[![Build Status](https://github.com/Haehnchen/crypto-trading-bot/actions/workflows/node.js.yml/badge.svg)](https://github.com/Haehnchen/crypto-trading-bot/actions/workflows/node.js.yml)
+[![Build Status](https://github.com/snow9351/cryptoTrading-Bot/actions/workflows/node.js.yml/badge.svg)](https://github.com/snow9351/cryptoTrading-Bot/actions/workflows/node.js.yml)
 
 A cryptocurrency trading bot supporting multiple exchanges via [CCXT](https://github.com/ccxt/ccxt).
 
@@ -21,7 +21,7 @@ A cryptocurrency trading bot supporting multiple exchanges via [CCXT](https://gi
 
 - node.js
 - sqlite3
-- [technicalindicators](https://github.com/anandanand84/technicalindicators)
+- [technicalindicators](https://github.com/snow9351/technicalindicators)
 - [TA-Lib](https://mrjbq7.github.io/ta-lib/)
 - [CCXT](https://github.com/ccxt/ccxt)
 - Tailwind CSS 4
@@ -124,12 +124,8 @@ server {
 
 ## Setting Up Telegram Bot
 
-First, you'll need to create a bot for Telegram. Just talk to [BotFather](https://telegram.me/botfather) and follow simple steps until it gives you a token for it.
-You'll also need to create a Telegram group, the place where you and crypto-trading-bot will communicate. After creating it, add the bot as administrator (make sure to uncheck "All Members Are Admins").
-
-### Retrieving Chat IDs
-
-Invite `@RawDataBot` to your group and get your group id in sended chat id field
+First, you'll need to create a bot for Telegram. Just talk to [BotFather](https://telegram.me/snow9351`) and follow simple steps until it gives you a token for it.
+You'll also need to create a Telegram group, the place where you and cryptoTrading-Bot will communicate. After creating it, add the bot as administrator (make sure to uncheck "All Members Are Admins").
 
 ```text
 Message
